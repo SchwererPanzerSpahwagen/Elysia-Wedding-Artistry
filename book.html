@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book a private consultation with Elysia Weddings. Share your vision and let us craft your dream celebration.">
+    <title>Book Consultation — Elysia Weddings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <a href="index.html" class="header-logo">Elysia Weddings</a>
+        <nav class="header-nav" id="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+        </nav>
+        <a href="book.html" class="btn-book active" id="btn-book-consultation">Book Consultation</a>
+    </header>
+
+    <!-- CONSULTATION FORM -->
+    <section class="consultation-section" id="consultation">
+        <div class="consultation-image">
+            <img src="Consultation.jpg" alt="Bride holding a beautiful bouquet of roses">
+        </div>
+        <div class="consultation-form-wrapper">
+            <h1>Send an Inquiry</h1>
+            <p>Please share the initial details of your celebration. Our creative director will respond within 48 hours to schedule your private consultation.</p>
+
+            <form id="consultation-form" onsubmit="return handleSubmit(event)">
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="fullName" placeholder="Fill your full name here" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="wedding-date">Wedding Date</label>
+                        <input type="date" id="wedding-date" name="weddingDate">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone-number">Phone Number</label>
+                        <input type="tel" id="phone-number" name="phoneNumber" placeholder="+62">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="your-vision">Your Vision</label>
+                    <textarea id="your-vision" name="yourVision" placeholder="Describe the atmosphere of your dream celebration..." rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit" id="btn-submit">Request Private Consultation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- GET IN TOUCH -->
+    <section class="get-in-touch" id="get-in-touch">
+        <h2>Get in Touch</h2>
+        <div class="contact-info">
+            <div class="contact-block" id="contact-location">
+                <p class="contact-label">Our Location</p>
+                <p>Jl. Raya Menur No.41, Manyar,<br>Surabaya, Indonesia 60116</p>
+            </div>
+            <div class="contact-block" id="contact-inquiries">
+                <p class="contact-label">Inquiries</p>
+                <p>elysiaweddings@gmail.com<br>+62 81745011</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <p class="footer-brand">Elysia Weddings</p>
+        <div class="footer-links">
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Facebook</a>
+        </div>
+        <p class="footer-copyright"><span>&copy;</span> 2026 Elysia Weddings. All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            const name = form.fullName.value;
+            alert(`Thank you, ${name}! Your consultation request has been sent. We will respond within 48 hours.`);
+            form.reset();
+            return false;
+        }
+    </script>
+
+</body>
+</html>
